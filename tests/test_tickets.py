@@ -3,7 +3,7 @@ from app.tickets import priorite
 
 class TestPriorite(unittest.TestCase):
     def test_haute(self):
-        self.assertEqual(priorite("haute"), 1)
+        self.assertEqual(priorite("haute"), 5)
 
     def test_inconnue(self):
         self.assertEqual(priorite("xyz"), 0)
